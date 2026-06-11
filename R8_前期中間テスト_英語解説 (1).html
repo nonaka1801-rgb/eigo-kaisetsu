@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>英語テスト解説｜令和８年度 第３学年 前期中間テスト</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap');
+
+  :root {
+    --blue:    #2563EB;
+    --blue-lt: #EFF6FF;
+    --blue-md: #BFDBFE;
+    --green:   #16A34A;
+    --green-lt:#F0FDF4;
+    --green-md:#BBF7D0;
+    --red:     #DC2626;
+    --red-lt:  #FEF2F2;
+    --yellow:  #CA8A04;
+    --yellow-lt:#FEFCE8;
+    --yellow-md:#FEF08A;
+    --gray:    #374151;
+    --gray-lt: #F9FAFB;
+    --gray-bd: #E5E7EB;
+    --radius:  10px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background: #F0F4F8;
+    color: var(--gray);
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    background: linear-gradient(135deg, #1E40AF 0%, #2563EB 60%, #3B82F6 100%);
+    color: white;
+    padding: 28px 24px 24px;
+    text-align: center;
+  }
+  .site-header .label {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    opacity: 0.8;
+    margin-bottom: 6px;
+  }
+  .site-header h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+  .site-header .sub {
+    margin-top: 8px;
+    font-size: 13px;
+    opacity: 0.85;
+  }
+
+  /* ── TOC ── */
+  .toc {
+    background: white;
+    margin: 20px auto;
+    max-width: 780px;
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+  .toc-title { font-size: 13px; font-weight: 700; color: var(--blue); margin-bottom: 10px; }
+  .toc-grid {
+    display: flex; flex-wrap: wrap; gap: 8px;
+  }
+  .toc-grid button {
+    background: var(--blue-lt);
+    color: var(--blue);
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--blue-md);
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .toc-grid button:hover { background: var(--blue-md); }
+
+  /* ── MAIN ── */
+  main {
+    max-width: 780px;
+    margin: 0 auto 40px;
+    padding: 0 16px;
+  }
+
+  /* ── SECTION CARD ── */
+  .section-card {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+    margin-bottom: 24px;
+    overflow: hidden;
+  }
+  .section-header {
+    background: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-header .num {
+    background: white;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 18px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .section-header .sec-title { font-size: 16px; font-weight: 700; }
+  .section-header .sec-sub   { font-size: 12px; opacity: 0.85; margin-top: 1px; }
+  .section-body { padding: 0; }
+
+  /* ── QUESTION BLOCK ── */
+  .q-block {
+    border-bottom: 1px solid var(--gray-bd);
+    padding: 18px 20px;
+  }
+  .q-block:last-child { border-bottom: none; }
+
+  .q-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .q-num {
+    background: var(--blue-lt);
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    border: 1px solid var(--blue-md);
+  }
+  .q-text {
+    font-size: 14px;
+    color: #4B5563;
+    line-height: 1.6;
+  }
+
+  /* 問題文ボックス */
+  .problem-box {
+    background: var(--gray-lt);
+    border: 1px solid var(--gray-bd);
+    border-radius: 7px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    font-size: 13.5px;
+  }
+  .problem-box .pb-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6B7280;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+  .problem-box .dialogue { margin: 3px 0; }
+  .problem-box .speaker  { font-weight: 700; color: var(--blue); min-width: 80px; display: inline-block; }
+  .problem-box .eng      { font-family: 'Open Sans', sans-serif; font-size: 14px; line-height: 1.8; }
+  .problem-box .blank    { display: inline-block; border-bottom: 2px solid #374151; min-width: 80px; text-align: center; }
+
+  /* 正解バッジ */
+  .answer-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .ans-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #6B7280;
+  }
+  .ans-badge {
+    background: var(--green);
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 4px 16px;
+    border-radius: 20px;
+  }
+  .ans-badge.writing {
+    background: #7C3AED;
+    font-family: 'Open Sans', sans-serif;
+    letter-spacing: 0.05em;
+  }
+  .score-badge {
+    background: var(--yellow-lt);
+    color: var(--yellow);
+    border: 1px solid var(--yellow-md);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+  }
+
+  /* 解説ボックス */
+  .exp-box {
+    background: #FFFBEB;
+    border-left: 4px solid #F59E0B;
+    border-radius: 0 7px 7px 0;
+    padding: 12px 14px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .exp-box.blue {
+    background: var(--blue-lt);
+    border-left-color: var(--blue);
+  }
+  .exp-box.green {
+    background: var(--green-lt);
+    border-left-color: var(--green);
+  }
+  .exp-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #92400E;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .exp-title.blue { color: #1D4ED8; }
+  .exp-title.green { color: var(--green); }
+
+  /* 選択肢一覧 */
+  .choices { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .choice {
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    border: 1.5px solid var(--gray-bd);
+    background: white;
+  }
+  .choice.correct {
+    background: var(--green-lt);
+    border-color: var(--green);
+    color: var(--green);
+    font-weight: 700;
+  }
+  .choice.wrong {
+    background: var(--red-lt);
+    border-color: #FCA5A5;
+    color: var(--red);
+    text-decoration: line-through;
+    opacity: 0.7;
+  }
+
+  /* 文法ポイント */
+  .grammar-box {
+    background: #F0F4FF;
+    border: 1.5px solid #C7D2FE;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-top: 10px;
+    font-size: 13px;
+  }
+  .grammar-box .g-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #4338CA;
+    margin-bottom: 5px;
+  }
+  .grammar-box .formula {
+    font-family: 'Open Sans', sans-serif;
+    background: white;
+    border: 1px solid #C7D2FE;
+    padding: 4px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 4px 0;
+    color: #1E1B4B;
+    font-weight: 700;
+  }
+
+  /* ポイントタグ */
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 4px;
+  }
+  .tag.思考 { background: #FEF3C7; color: #B45309; }
+  .tag.知識 { background: #DBEAFE; color: #1D4ED8; }
+
+  em { color: var(--blue); font-style: normal; font-weight: 700; }
+  strong.red { color: var(--red); }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: #9CA3AF;
+  }
+
+  @media (max-width: 600px) {
+    .site-header h1 { font-size: 18px; }
+    .q-top { flex-direction: column; gap: 6px; }
+    .problem-box .speaker { min-width: 60px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="label">令和８年度　第３学年</div>
+  <h1>前期中間テスト 英語<br>解説プリント</h1>
+  <div class="sub">なぜその答えになるのか、一緒に確認しよう！</div>
+</header>
+
+<div class="toc">
+  <div class="toc-title">📋 もくじ</div>
+  <div class="toc-grid">
+    <button onclick="scrollToSection('sec1')">【１】リスニング</button>
+    <button onclick="scrollToSection('sec2')">【２】語形変化・語句選択</button>
+    <button onclick="scrollToSection('sec3')">【３】語彙補充</button>
+    <button onclick="scrollToSection('sec4')">【４】Instagram日記 穴埋め</button>
+    <button onclick="scrollToSection('sec5')">【５】長文読解（SPAM記事）</button>
+    <button onclick="scrollToSection('sec6')">【６】チャット読解</button>
+    <button onclick="scrollToSection('sec7')">【７】図表読解</button>
+  </div>
+</div>
+
+<main>
+
+<!-- ══════════════════════════════════════════════════
+     【１】リスニング
+════════════════════════════════════════════════════ -->
+<section class="section-card" id="sec1">
+  <div class="section-header">
+    <div class="num">１</div>
+    <div>
+      <div class="sec-title">リスニング</div>
+      <div class="sec-sub">知識 3点×3 ／ 思考判断 4点×2　計17点</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <!-- (1) -->
+    <div class="q-block">
+      <div class="q-top">
+        <span class="q-num">(1) <span class="tag 知識">知識</span></span>
+        <span class="q-text">バースデーカードは最終的にどのようなデザインになりますか。</span>
+      </div>
+      <div class="problem-box">
+        <div class="pb-label">🎧 放送された英文</div>
+        <div class="dialogue"><span class="speaker">Saki:</span> <span class="eng">We're making a birthday card for Mom. <em>I want Mike to write a message on it.</em></span></div>
+        <div class="dialogue"><span class="speaker">Mike:</span> <span class="eng">Sure! Should I add some flowers?</span></div>
+        <div class="dialogue"><span class="speaker">Saki:</span> <span class="eng"><em>No,</em> but <em>I'll ask you to draw some stars.</em></span></div>
+        <div class="dialogue"><span class="speaker">Mike:</span> <span class="eng">OK!</span></div>
+      </div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge">ウ（星あり・花なし）</span>
+        <span class="score-badge">3点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説ポイント</div>
+        <p>「花はどう？（Should I add some flowers?）」という提案に対してSakiが<em>「No」</em>と断っています。→ 花は入らない。<br>
+        続けて<em>「stars を描くようにお願いする」</em>と言っているので、星は入る。<br>
+        文字（message）は最初から決まっています。</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 テスト範囲の文法が登場！</div>
+          <div class="formula">want A to do ／ ask A to do</div>
+          <p style="margin-top:6px">
+            <em>I want Mike to write</em> →「マイクに書いてほしい」<br>
+            <em>I'll ask you to draw</em> →「あなたに描くようお願いします」<br>
+            どちらも「A に〜してほしい／してもらう」という意味の重要構文です。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- (2) -->
+    <div class="q-block">
+      <div class="q-top">
+        <span class="q-num">(2) <span class="tag 知識">知識</span></span>
+        <span class="q-text">由紀のパソコンの周りは、現在どのような状況ですか。</span>
+      </div>
+      <div class="problem-box">
+        <div class="pb-label">🎧 放送された英文</div>
+        <div class="dialogue"><span class="speaker">Tom:</span> <span class="eng">Yuki, can you help me with my homework on the computer?</span></div>
+        <div class="dialogue"><span class="speaker">Yuki:</span> <span class="eng">Sorry. <em>It's hard for me to use my computer now because my cat is sleeping on the keyboard.</em></span></div>
+        <div class="dialogue"><span class="speaker">Tom:</span> <span class="eng">Oh! Is your coffee OK?</span></div>
+        <div class="dialogue"><span class="speaker">Yuki:</span> <span class="eng"><em>Yes, it's fine.</em> She's just sleeping there!</span></div>
+      </div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge">ア（猫がキーボードの上で寝ている）</span>
+        <span class="score-badge">3点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説ポイント</div>
+        <p>聞き取るべき情報は2つ：</p>
+        <p>① <em>my cat is sleeping on the keyboard</em>（猫がキーボードの上で寝ている）→ アが正解<br>
+        ② <em>Is your coffee OK? → Yes, it's fine.</em>（コーヒーは大丈夫）→ エ（コーヒーこぼし）は✗<br>
+        また「壊れたの？」という話は出てこないので イ（壊れている）も✗。</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 テスト範囲の文法が登場！</div>
+          <div class="formula">It is ～ for A to do</div>
+          <p style="margin-top:6px">
+            <em>It's hard for me to use my computer</em><br>
+            →「私にとって、パソコンを使うのが難しい状況です」<br>
+            「It」は形式主語で、本当の主語は「to use my computer」の部分です。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- (3) -->
+    <div class="q-block">
+      <div class="q-top">
+        <span class="q-num">(3) <span class="tag 知識">知識</span></span>
+        <span class="q-text">ブラウン先生が犬と<strong>よく</strong>行く「場所」の絵を選びなさい。</span>
+      </div>
+      <div class="problem-box">
+        <div class="pb-label">🎧 放送された英文</div>
+        <div class="dialogue"><span class="speaker">Emi:</span> <span class="eng">Have you ever been to the park with your dog?</span></div>
+        <div class="dialogue"><span class="speaker">Mr. Brown:</span> <span class="eng"><em>Yes, we go there a lot!</em></span></div>
+        <div class="dialogue"><span class="speaker">Emi:</span> <span class="eng">How about the beach or the river?</span></div>
+        <div class="dialogue"><span class="speaker">Mr. Brown:</span> <span class="eng"><em>We have been to the river once.</em> But <em>we have never been to the beach.</em></span></div>
+      </div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge">ア（公園）</span>
+        <span class="score-badge">3点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説ポイント</div>
+        <p>それぞれの場所を整理すると：</p>
+        <p>🌳 公園 → <em>we go there a lot!</em>（よく行く）✅ ← これが答え<br>
+        🌊 ビーチ → <em>we have never been</em>（一度も行ったことがない）✗<br>
+        🏞 川 → <em>we have been once</em>（1度だけ行ったことがある）<br>
+        ⛰ 山 → 話に出てこない</p>
+        <p>問いは「<strong>よく</strong>行く場所」なので、「1度だけ」の川ではなく「よく行く」公園が正解です。</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 テスト範囲の文法が登場！</div>
+          <div class="formula">Have you ever been to ～?（現在完了・経験）</div>
+          <p style="margin-top:6px">
+            <em>We have been to the river once.</em> →「川に1度行ったことがある」（経験）<br>
+            <em>We have never been to the beach.</em> →「ビーチには一度も行ったことがない」（経験の否定）
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- (4) 思考判断 -->
+    <div class="q-block">
+      <div class="q-top">
+        <span class="q-num">(4) <span class="tag 思考">思考判断</span></span>
+        <span class="q-text">健と咲が、帰国するALTのスミス先生へのプレゼントを選んでいます。2人が最終的に買うことにした本を選びなさい。</span>
+      </div>
+      <div class="problem-box">
+        <div class="pb-label">🎧 放送された英文</div>
+        <div class="dialogue"><span class="speaker">Ken:</span> <span class="eng">Saki, what should we get for Mr. Smith? How about a book about sushi?</span></div>
+        <div class="dialogue"><span class="speaker">Saki:</span> <span class="eng">Hmm, but I think he already knows a lot about sushi. He made it for us last month.</span></div>
+        <div class="dialogue"><span class="speaker">Ken:</span> <span class="eng">Really? Then how about tempura?</span></div>
+        <div class="dialogue"><span class="speaker">Saki:</span> <span class="eng">Well, he told me he wants to cook Japanese food at home. I think a book about sukiyaki is better. It's easy to make.</span></div>
+        <div class="dialogue"><span class="speaker">Ken:</span> <span class="eng">That's a good idea! Let's get that one.</span></div>
+      </div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge">ウ（「すき焼き」の本）</span>
+        <span class="score-badge">4点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説ポイント</div>
+        <p>最初に「寿司の本はどう？」→ スミス先生はすでに詳しいので却下<br>
+        次に「天ぷらは？」→ 採用されず<br>
+        「先生は家で日本料理を作りたい、すき焼きは簡単」という理由でSakiが提案<br>
+        → Kenが<em>「That's a good idea! Let's get that one.」</em>と賛成して決定！</p>
+        <p>流れ全体をつかまないと正解できない問題です。最後の一言「<em>Let's get that one</em>」に注目しましょう。</p>
+      </div>
+    </div>
+
+    <!-- (5) 思考判断 -->
+    <div class="q-block">
+      <div class="q-top">
+        <span class="q-num">(5) <span class="tag 思考">思考判断</span></span>
+        <span class="q-text">あなたは清掃ボランティアに参加する「中学生」です。あなたが最初に掃除に行くべき場所を選びなさい。</span>
+      </div>
+      <div class="problem-box">
+        <div class="pb-label">🎧 放送された英文</div>
+        <div class="dialogue"><span class="speaker">Leader:</span> <span class="eng">Thank you for coming today. We have two groups: high school students and junior high school students. First, high school students — I want you to clean the station. Second, <em>junior high school students — please start at the park.</em> It is near here. If we have time, let's clean the river together at the end.</span></div>
+      </div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge">ア（公園）</span>
+        <span class="score-badge">4点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説ポイント</div>
+        <p>グループが2つあるので、自分が「中学生（junior high school students）」であることを意識して聞く必要があります。</p>
+        <p>🏫 高校生 → 駅（station）を掃除<br>
+        🏫 <em>中学生 → 公園（park）から始める</em> ← 自分はここ！<br>
+        🌊 川（river）→ 時間があれば最後に全員で</p>
+        <p>「最初に行くべき場所」なので公園が正解。川は全員で最後に行く予定です。</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     【２】語形変化・語句選択
+════════════════════════════════════════════════════ -->
+<section class="section-card" id="sec2">
+  <div class="section-header">
+    <div class="num">２</div>
+    <div>
+      <div class="sec-title">語形変化・語句選択</div>
+      <div class="sec-sub">知識 3点×4 ／ 知識 2点×4　計20点</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(1)</span><span class="q-text">I called you at seven last night, but you didn't answer. — Sorry. I ( take ) a bath then.</span></div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge writing">was taking</span>
+        <span class="score-badge">3点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>「昨夜7時に電話した時」→ 過去のある時点に「お風呂に入っている最中だった」という意味。<br>
+        「〜していた（過去進行形）」= <em>was / were + 動詞ing</em><br>
+        主語が I なので <em>was taking</em> が正解です。</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 過去進行形</div>
+          <div class="formula">was / were + 動詞ing</div>
+          <p style="margin-top:6px">「（過去のある時点に）〜していた」<br>
+          I was taking a bath. →「お風呂に入っていた」</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(2)</span><span class="q-text">Let's play video games! — OK. I ( just / finish ) my homework.</span></div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge writing">have just finished</span>
+        <span class="score-badge">3点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>「just（ちょうど）〜したところだ」は現在完了の完了用法です。<br>
+        <em>have just finished</em> =「ちょうど宿題を終わらせたところ」<br>
+        「just」は have と過去分詞の間に置きます。</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 現在完了・完了用法</div>
+          <div class="formula">have / has + just + 過去分詞</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(3)</span><span class="q-text">Yes. We ( wait ) for forty minutes. — 40分間ずっと待っている状況</span></div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge writing">have been waiting</span>
+        <span class="score-badge">3点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>「40分間ずっと待っている（今も待っている）」→ 過去から今まで継続している動作 = <em>現在完了進行形</em><br>
+        <em>have been waiting</em> =「ずっと待ち続けている」</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 現在完了進行形</div>
+          <div class="formula">have / has + been + 動詞ing</div>
+          <p style="margin-top:6px">「（過去から今まで）ずっと〜し続けている」</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(4)</span><span class="q-text">It's Okinawa. I ( be ) there twice.</span></div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge writing">have been</span>
+        <span class="score-badge">3点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>「twice（2回）」は回数を表すので、<em>現在完了・経験用法</em>です。<br>
+        「〜に行ったことがある」は <em>have been to ～</em> を使います。<br>
+        「twice」がすでにあるので「to」は不要です。</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 現在完了・経験用法</div>
+          <div class="formula">have / has + been to ～</div>
+          <p style="margin-top:6px">経験を表す語：once（1回）、twice（2回）、～ times（〜回）、ever、never など</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(5)</span><span class="q-text">I'm looking for my glasses. I can't find them. — I (　) them on the table ten minutes ago.</span></div>
+      <div class="choices">
+        <span class="choice wrong">ア see</span>
+        <span class="choice correct">イ saw ✓</span>
+        <span class="choice wrong">ウ have seen</span>
+        <span class="choice wrong">エ am seeing</span>
+      </div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge">イ saw</span><span class="score-badge">2点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p><em>ten minutes ago（10分前に）</em> は「過去の特定の時点」を表す言葉です。<br>
+        過去の特定の時点 → <strong class="red">現在完了は使えない！</strong> 過去形を使います。<br>
+        saw = see の過去形。「10分前に見た」</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(6)</span><span class="q-text">Where is Ken? — He (　) to the library. He's not here now.</span></div>
+      <div class="choices">
+        <span class="choice wrong">ア goes</span>
+        <span class="choice wrong">イ went</span>
+        <span class="choice correct">ウ has gone ✓</span>
+        <span class="choice wrong">エ is going</span>
+      </div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge">ウ has gone</span><span class="score-badge">2点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>「今ここにいない（He's not here now）」→ 行ってしまって今はいないという<em>現在完了・結果用法</em>。<br>
+        <em>has gone to ～</em> =「〜に行ってしまった（今はここにいない）」<br>
+        ※ <em>has been to</em>（行ったことがある）との区別に注意！</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 gone と been の違い</div>
+          <div class="formula">has gone to ～ →「行ってしまった（今ここにいない）」</div>
+          <div class="formula">has been to ～ →「行ったことがある（今はここにいる）」</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(7)</span><span class="q-text">This box is very heavy. I can't carry it. — Don't worry. I (　) you.</span></div>
+      <div class="choices">
+        <span class="choice wrong">ア help</span>
+        <span class="choice wrong">イ helped</span>
+        <span class="choice correct">ウ will help ✓</span>
+        <span class="choice wrong">エ have helped</span>
+      </div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge">ウ will help</span><span class="score-badge">2点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>「心配しないで。手伝います」→ 今この場で決めた意志・申し出 = <em>will</em> を使います。<br>
+        現在形（help）だと「いつも手伝う」という意味になってしまいます。</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(8)</span><span class="q-text">Have you ever eaten Thai food? — Yes. I (　) some at a restaurant in Tokyo last year.</span></div>
+      <div class="choices">
+        <span class="choice wrong">ア eat</span>
+        <span class="choice correct">イ ate ✓</span>
+        <span class="choice wrong">ウ have eaten</span>
+        <span class="choice wrong">エ have been eating</span>
+      </div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge">イ ate</span><span class="score-badge">2点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p><em>last year（去年）</em> は過去の特定の時点 → 現在完了は不可！<br>
+        ate = eat の過去形。「去年、東京のレストランで食べた」</p>
+        <p>Have you ever…? で経験を聞かれても、答える文に「last year」などの過去の時点を示す言葉があれば<strong class="red">過去形</strong>で答えます。</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     【３】語彙補充
+════════════════════════════════════════════════════ -->
+<section class="section-card" id="sec3">
+  <div class="section-header">
+    <div class="num">３</div>
+    <div>
+      <div class="sec-title">語彙補充</div>
+      <div class="sec-sub">知識 2点×4　計8点</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(1) r___</span><span class="q-text">We must ( r　　) food waste. ／ 食品ロスを〜しなければならない</span></div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge writing">reduce</span><span class="score-badge">2点</span></div>
+      <div class="exp-box blue">
+        <div class="exp-title blue">💡 解説</div>
+        <p><em>reduce</em> =「減らす」。食品ロスを「減らす」という文脈です。<br>
+        re-duce → 再び小さくする、というイメージで覚えましょう。</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(2) c___</span><span class="q-text">It is so cute and ( c　　)! ／ かわいくて〜！</span></div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge writing">colorful</span><span class="score-badge">2点</span></div>
+      <div class="exp-box blue">
+        <div class="exp-title blue">💡 解説</div>
+        <p><em>colorful</em> =「カラフルな、色鮮やかな」。お弁当箱を褒める場面なので「かわいくて色鮮やか」が自然です。</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(3) s___</span><span class="q-text">That's good news! I am ( s　　). ／ それはいいね！私は〜です。</span></div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge writing">starving</span><span class="score-badge">2点</span></div>
+      <div class="exp-box blue">
+        <div class="exp-title blue">💡 解説</div>
+        <p><em>starving</em> =「お腹がぺこぺこ」。「I'm hungry」より強い空腹の表現です。<br>
+        「お昼にしよう！」という流れなので、お腹が空いているという内容がぴったり。</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(4) B___</span><span class="q-text">( B　　) they order more bentos than they need. ／ なぜコンビニは弁当を大量廃棄するの？→〜だから</span></div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge writing">Because</span><span class="score-badge">2点</span></div>
+      <div class="exp-box blue">
+        <div class="exp-title blue">💡 解説</div>
+        <p><em>Because</em> =「なぜなら〜だから」。Why? で理由を問われた答えは Because で始めます。<br>
+        「必要以上に注文するから」という理由が続いています。</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     【４】Instagram日記 穴埋め
+════════════════════════════════════════════════════ -->
+<section class="section-card" id="sec4">
+  <div class="section-header">
+    <div class="num">４</div>
+    <div>
+      <div class="sec-title">長文穴埋め（Instagram日記）</div>
+      <div class="sec-sub">知識 2点×10　計20点</div>
+    </div>
+  </div>
+  <div class="section-body">
+    <div class="q-block">
+      <div class="problem-box">
+        <div class="pb-label">📱 日記の全文（答えを入れた状態）</div>
+        <p style="font-size:13px; line-height:2">
+          I made curry and rice. <em>（① It）</em> is difficult <em>（② for）</em> me to cook well, but it was fun.<br>
+          After dinner, I <em>（③ asked）</em> my brother <em>（④ to）</em> wash the dishes. But he smiled and said, "I <em>（⑤ have）</em> <em>（⑥ already）</em> washed them! I did it before dinner."<br>
+          My mother said, "I want you <em>（⑦ not）</em> <em>（⑧ to）</em> play games at night."<br>
+          I <em>（⑨ have）</em> <em>（⑩ seen）</em> him in another action movie once.
+        </p>
+      </div>
+
+      <div style="display:grid; gap:10px; margin-top:4px">
+
+        <div class="exp-box green">
+          <div class="exp-title green">① It　② for</div>
+          <p><em>It is difficult for me to cook well.</em><br>
+          「It is ～ for A to do」構文。Itは形式主語で「（私にとって）上手に料理するのは難しい」。<br>
+          ①は形式主語の <em>It</em>、②は「A にとって」を表す <em>for</em> が入ります。</p>
+        </div>
+
+        <div class="exp-box green">
+          <div class="exp-title green">③ asked　④ to</div>
+          <p><em>I asked my brother to wash the dishes.</em><br>
+          「ask A to do」=「A に〜するよう頼む」。③は asked（過去形）、④は to が入ります。</p>
+        </div>
+
+        <div class="exp-box green">
+          <div class="exp-title green">⑤ have　⑥ already</div>
+          <p><em>I have already washed them!</em><br>
+          現在完了・完了用法。「already（すでに）」は have と過去分詞の間に置きます。</p>
+        </div>
+
+        <div class="exp-box green">
+          <div class="exp-title green">⑦ not　⑧ to</div>
+          <p><em>I want you not to play games at night.</em><br>
+          「want A not to do」=「A に〜してほしくない」。否定は <em>not</em> を to の前に置きます。</p>
+          <div class="grammar-box">
+            <div class="g-title">📌 want A to do の否定</div>
+            <div class="formula">want A not to do「A に〜してほしくない」</div>
+          </div>
+        </div>
+
+        <div class="exp-box green">
+          <div class="exp-title green">⑨ have　⑩ seen</div>
+          <p><em>I have seen him in another action movie once.</em><br>
+          「once（1度）」があるので現在完了・経験用法。see の過去分詞は <em>seen</em>。</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     【５】長文読解（SPAM記事）
+════════════════════════════════════════════════════ -->
+<section class="section-card" id="sec5">
+  <div class="section-header">
+    <div class="num">５</div>
+    <div>
+      <div class="sec-title">長文読解（International Food Culture）</div>
+      <div class="sec-sub">思判表 3点 ／ 思判表 3点×2 ／ 知識3点＋思判表3点　計15点</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(1) <span class="tag 思考">思考判断</span></span><span class="q-text">この記事の内容と合っているものを選びなさい。</span></div>
+      <div class="choices">
+        <span class="choice wrong">ア 海外では人気がない → ✗ 本文と逆</span>
+        <span class="choice wrong">イ スパムの作り方を教えた → ✗ 本文にない</span>
+        <span class="choice correct">ウ おにぎり＋スパムの組み合わせ ✓</span>
+        <span class="choice wrong">エ アメリカの影響で日本に伝わった → ✗ 逆</span>
+      </div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge">ウ</span><span class="score-badge">3点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>ア：本文は「日本の弁当は美しく健康的でおいしいから海外で人気」→ 正反対なので✗<br>
+        イ：「スパムの作り方を教えた」という記述はない → ✗<br>
+        <em>ウ：SPAM musubi is a combination of Japanese onigiri and American SPAM.</em>（本文そのまま）→ ✅<br>
+        エ：ハワイの食文化がアメリカから来た話であり、「日本に伝わった」ではない → ✗</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(2) <span class="tag 思考">思考判断</span></span><span class="q-text">対話文の①②に入る英単語を書きなさい。</span></div>
+      <div class="problem-box">
+        <div class="pb-label">📄 対話文</div>
+        <div class="dialogue"><span class="eng">Japanese bentos are great. They are good for our ( ① ), and they taste good.</span></div>
+        <div class="dialogue"><span class="eng">You: Yes! It is ( ② ) by many people there.</span></div>
+      </div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge writing">① health</span>
+        <span class="ans-badge writing">② loved（enjoyed）</span>
+        <span class="score-badge">3点×2</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>①：本文に <em>bentos are beautiful, healthy, and tasty</em> とある。「健康によい」→ <em>good for our health</em>（健康に良い）。</p>
+        <p>②：ハワイで人気があることを伝える文。<em>It is loved by many people there.</em>（多くの人に愛されている）受動態の形です。<em>enjoyed</em> も可。</p>
+        <div class="grammar-box">
+          <div class="g-title">📌 受動態（受け身）</div>
+          <div class="formula">be動詞 + 過去分詞 + by ～「〜によって…される」</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(3) <span class="tag 思考">思考判断</span></span><span class="q-text">ケイティの質問に25〜35語の英語で答えなさい。</span></div>
+      <div class="problem-box">
+        <div class="pb-label">📄 ケイティの質問</div>
+        <p style="font-size:13px; font-style:italic">"I want to try some interesting Japanese food like SPAM musubi. What food do you recommend? And why?"</p>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説・採点ポイント</div>
+        <p><strong>書くべき内容：</strong><br>
+        ① おすすめの食べ物（または弁当のおかず）を1つ具体的に書く<br>
+        ② その理由や特徴を具体的に書く</p>
+        <p style="margin-top:8px"><strong>模範解答例：</strong></p>
+        <div class="problem-box" style="background:white; margin-top:6px">
+          <p style="font-size:13px; font-family:'Courier New', monospace; line-height:1.8">
+            I recommend <em>karaage</em>, Japanese fried chicken. It is very popular in Japan. It is easy to eat and tastes great. I think you will love it because it is crispy and juicy. (30 words)
+          </p>
+        </div>
+        <p style="margin-top:8px; font-size:13px">採点のコツ：語数（25〜35語）を数えること！「and」「it」も1語として数えます。</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     【６】チャット読解
+════════════════════════════════════════════════════ -->
+<section class="section-card" id="sec6">
+  <div class="section-header">
+    <div class="num">６</div>
+    <div>
+      <div class="sec-title">チャット読解（英語劇グループチャット）</div>
+      <div class="sec-sub">思考判断 3点×3　計9点</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(1) <span class="tag 思考">思考判断</span></span><span class="q-text">「まだ終わっていないこと」をメモに書きなさい。</span></div>
+      <div class="answer-row"><span class="ans-label">正解例</span><span class="ans-badge">王様の役を演じる人（俳優）を1人確保すること</span><span class="score-badge">3点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>チャットで確認できる「完了していること」：<br>
+        ✅ 台本チェック → Mr. Brownが終わらせた<br>
+        ✅ 衣装制作 → 由紀が進めている</p>
+        <p style="margin-top:6px">「<em>We need one more actor for the king's role.</em>」（王様の役の俳優がもう1人必要）<br>
+        → これがまだ解決していない問題です。ブラウン先生が引き受けることになりましたが、「確保した」という意味では解決済みとも言えるため、<em>「ブラウン先生に王様の役を依頼すること」</em>という記述も正解になり得ます。</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(2) <span class="tag 思考">思考判断</span></span><span class="q-text">「ブラウン先生の様子や状況の変化」として最も適切なものを選びなさい。</span></div>
+      <div class="choices">
+        <span class="choice wrong">ア 疲れていた → ✗（そんな記述なし）</span>
+        <span class="choice wrong">イ 衣装を手伝うと提案 → ✗</span>
+        <span class="choice correct">ウ 手伝いを申し出たら役を頼まれた ✓</span>
+        <span class="choice wrong">エ 不安だった → ✗</span>
+      </div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge">ウ</span><span class="score-badge">3点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>チャットの流れを整理すると：<br>
+        ① ブラウン先生：劇に興味を持ち「Do you need any help?」と申し出る<br>
+        ② 健：「王様の役が必要」と伝えて先生に頼む<br>
+        ③ ブラウン先生：「Haha, okay. I will do my best.」と引き受ける</p>
+        <p>→ 手伝いを申し出たら<em>思いがけない役を頼まれて</em>引き受けた = ウが正解</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(3) <span class="tag 思考">思考判断</span></span><span class="q-text">健がブラウン先生に「一番伝えたかったこと」はどれですか。</span></div>
+      <div class="choices">
+        <span class="choice wrong">ア 台本がすばらしい → ✗（話題のきっかけにすぎない）</span>
+        <span class="choice wrong">イ 由紀が大変 → ✗（状況説明）</span>
+        <span class="choice correct">ウ 王様の役を演じてほしい ✓</span>
+        <span class="choice wrong">エ 文化祭に来てほしい → ✗</span>
+      </div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge">ウ</span><span class="score-badge">3点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>「<em>We want you to play the role!</em>」（先生に役を演じてほしい！）<br>
+        これがチャット全体のクライマックスであり、健がメッセージを送った最大の目的です。<br>
+        台本の話や由紀の話は、この本題に自然につなげるための「会話の流れ作り」です。</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     【７】図表読解
+════════════════════════════════════════════════════ -->
+<section class="section-card" id="sec7">
+  <div class="section-header">
+    <div class="num">７</div>
+    <div>
+      <div class="sec-title">図表読解（フードロスアンケート）</div>
+      <div class="sec-sub">思考判断 2点×2　計4点</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(1) <span class="tag 思考">思考判断</span></span><span class="q-text">グラフの空欄【ア】〜【ウ】に入る最も適切なものを A〜D から選びなさい。</span></div>
+      <div class="problem-box">
+        <div class="pb-label">📄 発表原稿のヒント</div>
+        <p style="font-size:13px; line-height:1.9">
+          The most popular answer is <em>"Eat everything on my plate."</em> <strong>Half of the students chose it.</strong> → 50% = 【ア】<br>
+          The second popular answer is <em>"Check the fridge before shopping."</em> → 30% = 【イ】<br>
+          Only a few students chose <em>"Use to-go boxes."</em> → 10% = 【ウ】
+        </p>
+      </div>
+      <div class="answer-row">
+        <span class="ans-label">正解</span>
+        <span class="ans-badge">ア → D</span>
+        <span class="ans-badge">イ → B</span>
+        <span class="ans-badge">ウ → A</span>
+        <span class="score-badge">各1点</span>
+      </div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>発表原稿の順番と割合を対応させます：<br>
+        50%（最多）= <em>Eat everything on my plate</em> = <strong>D</strong><br>
+        30%（2番目）= <em>Check the fridge before shopping</em> = <strong>B</strong><br>
+        10%（少数）= <em>Use to-go boxes</em> = <strong>A</strong><br>
+        C（Use a smaller plate）は発表に出てこない → Others(10%) に含まれる</p>
+      </div>
+    </div>
+
+    <div class="q-block">
+      <div class="q-top"><span class="q-num">(2) <span class="tag 思考">思考判断</span></span><span class="q-text">「買い物に行く前に冷蔵庫を確認する」と答えた生徒の人数は何人？</span></div>
+      <div class="answer-row"><span class="ans-label">正解</span><span class="ans-badge writing">9人</span><span class="score-badge">2点</span></div>
+      <div class="exp-box">
+        <div class="exp-title">💡 解説</div>
+        <p>グラフより「Check the fridge before shopping」= <em>30%</em><br>
+        アンケートの総人数は <em>30人</em>（発表原稿に "I asked our classmates" とある）<br>
+        <em>30人 × 30% = 30 × 0.3 = <strong>9人</strong></em></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  令和８年度　第３学年　前期中間テスト　英語　解説 ／ ご不明な点は先生に聞いてください
+</footer>
+
+<script>
+function scrollToSection(id) {
+  var el = document.getElementById(id);
+  if (el) {
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+</script>
+</body>
+</html>
